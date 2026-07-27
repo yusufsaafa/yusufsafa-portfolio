@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Yusuf Safa Kılıç — Flutter ve Mobile Developer portfolyosu." />
+  <title>Yusuf Safa Kılıç — Mobile Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise"></div>
+
+  <header class="site-header">
+    <a class="logo" href="#top" aria-label="Ana sayfa">YSK<span>.</span></a>
+    <nav aria-label="Ana menü">
+      <a href="#work">Projeler</a>
+      <a href="#about">Hakkımda</a>
+      <a href="#contact">İletişim</a>
+    </nav>
+    <a class="header-cta" href="Yusuf_Safa_Kilic_ATS_CV.pdf" target="_blank" rel="noreferrer">CV</a>
+  </header>
+
+  <main id="top">
+    <section class="hero section-shell">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span> Yeni fırsatlara açık</p>
+        <h1>Mobil ürünleri<br><em>fikirden yayına</em><br>taşıyorum.</h1>
+        <p class="hero-text">Flutter odaklı; gerçek zamanlı sistemler, ölçeklenebilir mimari ve güçlü kullanıcı deneyimleri geliştiren bir Mobile Developer.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#work">Projeleri gör</a>
+          <a class="button ghost" href="mailto:yusufsafakilic@gmail.com">İletişime geç</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal delay-1" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="phone-card">
+          <div class="phone-top"><span></span><span></span></div>
+          <div class="app-label">SOZIAL</div>
+          <div class="app-title">Kampüs hayatı<br>seninle başlar.</div>
+          <div class="story-row">
+            <i></i><i></i><i></i><i></i>
+          </div>
+          <div class="feed-card">
+            <div class="feed-head"><span></span><b></b></div>
+            <div class="feed-media"></div>
+            <div class="feed-lines"><span></span><span></span></div>
+          </div>
+        </div>
+        <div class="floating-chip chip-one">Riverpod</div>
+        <div class="floating-chip chip-two">Socket.IO</div>
+        <div class="floating-chip chip-three">Flutter</div>
+      </div>
+    </section>
+
+    <section class="metrics section-shell reveal">
+      <div><strong>3+</strong><span>Yıl Flutter deneyimi</span></div>
+      <div><strong>1</strong><span>Uçtan uca geliştirilen ürün</span></div>
+      <div><strong>10+</strong><span>Üretim seviyesinde modül</span></div>
+      <div><strong>∞</strong><span>Öğrenme ve üretme isteği</span></div>
+    </section>
+
+    <section id="work" class="projects section-shell">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Seçili çalışmalar</p>
+        <h2>Sadece ekran değil,<br><span>çalışan sistemler.</span></h2>
+      </div>
+
+      <article class="project project-featured reveal">
+        <div class="project-copy">
+          <span class="project-index">01 / Product</span>
+          <h3>Sozial</h3>
+          <p>Üniversite öğrencileri için sosyal akış, hikâyeler, gerçek zamanlı mesajlaşma, etkinlik, biletleme ve bildirim sistemlerini tek üründe buluşturan mobil platform.</p>
+          <div class="tags"><span>Flutter</span><span>Riverpod</span><span>Socket.IO</span><span>OneSignal</span><span>Hive</span></div>
+          <ul class="project-points">
+            <li>Provider’dan Riverpod’a modüler mimari geçişi</li>
+            <li>Gerçek zamanlı mesajlaşma ve yerel cache senkronizasyonu</li>
+            <li>Etkinlik, bilet ve bildirim akışları</li>
+          </ul>
+        </div>
+        <div class="project-art sozial-art" aria-hidden="true">
+          <div class="mockup back"><div></div></div>
+          <div class="mockup front"><div class="mock-story"></div><div class="mock-post"></div><div class="mock-nav"></div></div>
+        </div>
+      </article>
+
+      <div class="project-grid">
+        <article class="project reveal">
+          <div class="project-copy">
+            <span class="project-index">02 / Data</span>
+            <h3>Social Media Analytics</h3>
+            <p>Davranışsal kümeleme, trend tespiti ve bilgi yayılımını analiz eden modüler veri sistemi ve çift dilli Streamlit paneli.</p>
+            <div class="tags"><span>Python</span><span>Streamlit</span><span>NetworkX</span></div>
+          </div>
+          <div class="mini-art chart-art" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b></div>
+        </article>
+
+        <article class="project reveal delay-1">
+          <div class="project-copy">
+            <span class="project-index">03 / AI</span>
+            <h3>Brain Hemorrhage Detection</h3>
+            <p>BT görüntülerinde beyin kanaması sınıflandırması için eğitim, değerlendirme, GUI ve batch inference akışları.</p>
+            <div class="tags"><span>PyTorch</span><span>ConvNeXt</span><span>CNN</span></div>
+          </div>
+          <div class="mini-art scan-art" aria-hidden="true"><div class="brain"></div><span></span></div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-copy">
+            <span class="project-index">04 / Audio AI</span>
+            <h3>Hey Pakize</h3>
+            <p>Türkçe kesin ifade algılama için akustik özellikler, hard-negative üretimi, threshold calibration ve gerçek zamanlı inference.</p>
+            <div class="tags"><span>librosa</span><span>scikit-learn</span><span>Python</span></div>
+          </div>
+          <div class="mini-art audio-art" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </article>
+
+        <article class="project reveal delay-1">
+          <div class="project-copy">
+            <span class="project-index">05 / Mobile</span>
+            <h3>QuickNote</h3>
+            <p>Figma tasarımından geliştirilen; CRUD akışları, typed navigation ve masonry düzeni içeren React Native not uygulaması.</p>
+            <div class="tags"><span>React Native</span><span>TypeScript</span><span>Navigation</span></div>
+          </div>
+          <div class="mini-art notes-art" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about section-shell">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Hakkımda</p>
+        <h2>Kod yazmaktan öte,<br><span>ürün sahipliği.</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>Düzce Üniversitesi İngilizce Bilgisayar Mühendisliği mezunuyum. Mobil geliştirmede özellikle Flutter, state management, API entegrasyonları, gerçek zamanlı iletişim ve offline-friendly veri akışlarına odaklanıyorum.</p>
+          <p>Bir özelliğin yalnızca çalışmasını değil; anlaşılır, sürdürülebilir, test edilebilir ve kullanıcı tarafında güvenilir olmasını önemsiyorum.</p>
+        </div>
+        <div class="skills reveal delay-1">
+          <div><span>Mobile</span><p>Flutter, React Native, Dart, TypeScript</p></div>
+          <div><span>Architecture</span><p>Clean Architecture, MVVM, Repository, DI</p></div>
+          <div><span>Backend & API</span><p>REST, Dio, Socket.IO, Postman, RDK</p></div>
+          <div><span>Data & Tools</span><p>Hive, SQLite, Git, GitHub, Figma</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience section-shell">
+      <div class="section-heading compact reveal"><p class="eyebrow">Deneyim</p><h2>Üretim geçmişi</h2></div>
+      <div class="timeline reveal">
+        <div class="timeline-item">
+          <div><span>2023 — Bugün</span><h3>Flutter Developer</h3><p>Sozial · Self-developed product</p></div>
+          <p>Ürünün mobil mimarisi, sosyal özellikleri, mesajlaşma, etkinlik, cache ve bildirim sistemleri üzerinde uçtan uca geliştirme.</p>
+        </div>
+        <div class="timeline-item">
+          <div><span>2024</span><h3>Backend & QA Intern</h3><p>Retter.io</p></div>
+          <p>TypeScript backend görevleri, API testleri, edge-case analizi ve yeniden üretilebilir hata raporları.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section-shell reveal">
+      <p class="eyebrow">Yeni bir şey üretelim</p>
+      <h2>Bir fikrin varsa,<br><span>konuşalım.</span></h2>
+      <div class="contact-links">
+        <a href="mailto:yusufsafakilic@gmail.com">yusufsafakilic@gmail.com ↗</a>
+        <a href="https://github.com/yusufsaafa" target="_blank" rel="noreferrer">GitHub ↗</a>
+        <a href="Yusuf_Safa_Kilic_ATS_CV.pdf" target="_blank" rel="noreferrer">CV’yi görüntüle ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="section-shell">
+    <span>© 2026 Yusuf Safa Kılıç</span>
+    <a href="#top">Yukarı dön ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
