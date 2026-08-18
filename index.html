@@ -9,6 +9,22 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
+  <style>
+    .jetlag-project{margin-top:22px;min-height:620px}
+    .jetlag-art{background:radial-gradient(circle at 28% 22%,rgba(127,92,255,.3),transparent 34%),radial-gradient(circle at 78% 76%,rgba(184,255,90,.18),transparent 32%),#0b0b0d;display:grid;place-items:center;padding:42px}
+    .jetlag-system{width:min(100%,500px);display:grid;gap:14px;position:relative}
+    .jetlag-system:before{content:"";position:absolute;left:29px;top:38px;bottom:38px;width:1px;background:linear-gradient(var(--accent-2),var(--accent));opacity:.55}
+    .jetlag-node{position:relative;display:grid;grid-template-columns:58px 1fr;align-items:center;gap:15px;padding:15px 18px;border:1px solid var(--line);border-radius:18px;background:rgba(18,18,21,.88);backdrop-filter:blur(10px);box-shadow:0 16px 45px rgba(0,0,0,.22)}
+    .jetlag-node strong{position:relative;z-index:2;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:#17171b;border:1px solid rgba(255,255,255,.14);font-family:Manrope;font-size:11px;color:var(--accent)}
+    .jetlag-node b{display:block;font-family:Manrope;font-size:15px;margin-bottom:3px}
+    .jetlag-node span{display:block;color:var(--muted);font-size:12px;line-height:1.45}
+    .jetlag-route{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;color:#d9d6ce;font-family:Manrope;font-weight:700}
+    .jetlag-route i{font-style:normal;color:var(--accent);font-size:20px}
+    .jetlag-badge{display:inline-flex;align-items:center;gap:8px;margin-top:28px;font-size:12px;color:#d6d2ca}
+    .jetlag-badge:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent-2);box-shadow:0 0 14px var(--accent-2)}
+    @media(max-width:900px){.jetlag-art{min-height:560px}.jetlag-project{margin-top:22px}}
+    @media(max-width:560px){.jetlag-art{min-height:500px;padding:24px}.jetlag-node{grid-template-columns:48px 1fr;padding:13px}.jetlag-system:before{left:24px}}
+  </style>
 </head>
 <body>
   <div class="noise"></div>
@@ -42,9 +58,7 @@
           <div class="phone-top"><span></span><span></span></div>
           <div class="app-label">SOZIAL</div>
           <div class="app-title">Kampüs hayatı<br>seninle başlar.</div>
-          <div class="story-row">
-            <i></i><i></i><i></i><i></i>
-          </div>
+          <div class="story-row"><i></i><i></i><i></i><i></i></div>
           <div class="feed-card">
             <div class="feed-head"><span></span><b></b></div>
             <div class="feed-media"></div>
@@ -88,10 +102,35 @@
         </div>
       </article>
 
+      <article class="project project-featured jetlag-project reveal">
+        <div class="project-copy">
+          <span class="project-index">02 / Full-stack Mobile Platform</span>
+          <h3>Jetlag Platform</h3>
+          <p>DST-aware bir jet lag planlama platformu. Havalimanı IATA kodları, yerel kalkış zamanı, havaalanı zaman dilimleri ve seyahat yönünden yolculuk modelleyerek kişiselleştirilmiş plan üretme altyapısı üzerine geliştiriliyor.</p>
+          <div class="tags"><span>React Native</span><span>Expo</span><span>TypeScript</span><span>NestJS</span><span>pnpm Monorepo</span><span>React Query</span></div>
+          <ul class="project-points">
+            <li>Mobile, backend ve ortak domain paketlerini aynı TypeScript monorepo içinde ayıran yapı</li>
+            <li>IATA airport data ve gerçek timezone bilgisiyle DST-aware timezone farkı ve eastward/westward yön hesaplama</li>
+            <li>NestJS API, authentication akışı ve recommendation engine için paylaşılan tip/domain katmanları</li>
+          </ul>
+          <div class="jetlag-badge">Domain-first travel & circadian planning architecture</div>
+        </div>
+        <div class="project-art jetlag-art" aria-hidden="true">
+          <div class="jetlag-system">
+            <div class="jetlag-route"><span>IST</span><i>→</i><span>JFK</span></div>
+            <div class="jetlag-node"><strong>01</strong><div><b>React Native / Expo</b><span>Trip input, airport search and mobile state</span></div></div>
+            <div class="jetlag-node"><strong>02</strong><div><b>NestJS API + Auth</b><span>Typed backend boundary and authenticated flows</span></div></div>
+            <div class="jetlag-node"><strong>03</strong><div><b>Trip Domain</b><span>IATA, local departure, timezone and direction model</span></div></div>
+            <div class="jetlag-node"><strong>04</strong><div><b>DST-aware Timezone Engine</b><span>Real UTC difference from airport time zones</span></div></div>
+            <div class="jetlag-node"><strong>05</strong><div><b>Recommendation Engine</b><span>Personalized circadian plan pipeline</span></div></div>
+          </div>
+        </div>
+      </article>
+
       <div class="project-grid">
         <article class="project reveal">
           <div class="project-copy">
-            <span class="project-index">02 / Data</span>
+            <span class="project-index">03 / Data</span>
             <h3>Social Media Analytics</h3>
             <p>Davranışsal kümeleme, trend tespiti ve bilgi yayılımını analiz eden modüler veri sistemi ve çift dilli Streamlit paneli.</p>
             <div class="tags"><span>Python</span><span>Streamlit</span><span>NetworkX</span></div>
@@ -101,7 +140,7 @@
 
         <article class="project reveal delay-1">
           <div class="project-copy">
-            <span class="project-index">03 / AI</span>
+            <span class="project-index">04 / AI</span>
             <h3>Brain Hemorrhage Detection</h3>
             <p>BT görüntülerinde beyin kanaması sınıflandırması için eğitim, değerlendirme, GUI ve batch inference akışları.</p>
             <div class="tags"><span>PyTorch</span><span>ConvNeXt</span><span>CNN</span></div>
@@ -111,7 +150,7 @@
 
         <article class="project reveal">
           <div class="project-copy">
-            <span class="project-index">04 / Audio AI</span>
+            <span class="project-index">05 / Audio AI</span>
             <h3>Hey Pakize</h3>
             <p>Türkçe kesin ifade algılama için akustik özellikler, hard-negative üretimi, threshold calibration ve gerçek zamanlı inference.</p>
             <div class="tags"><span>librosa</span><span>scikit-learn</span><span>Python</span></div>
@@ -121,7 +160,7 @@
 
         <article class="project reveal delay-1">
           <div class="project-copy">
-            <span class="project-index">05 / Mobile</span>
+            <span class="project-index">06 / Mobile</span>
             <h3>QuickNote</h3>
             <p>Figma tasarımından geliştirilen; CRUD akışları, typed navigation ve masonry düzeni içeren React Native not uygulaması.</p>
             <div class="tags"><span>React Native</span><span>TypeScript</span><span>Navigation</span></div>
@@ -142,10 +181,10 @@
           <p>Bir özelliğin yalnızca çalışmasını değil; anlaşılır, sürdürülebilir, test edilebilir ve kullanıcı tarafında güvenilir olmasını önemsiyorum.</p>
         </div>
         <div class="skills reveal delay-1">
-          <div><span>Mobile</span><p>Flutter, React Native, Dart, TypeScript</p></div>
-          <div><span>Architecture</span><p>Clean Architecture, MVVM, Repository, DI</p></div>
-          <div><span>Backend & API</span><p>REST, Dio, Socket.IO, Postman, RDK</p></div>
-          <div><span>Data & Tools</span><p>Hive, SQLite, Git, GitHub, Figma</p></div>
+          <div><span>Mobile</span><p>Flutter, React Native, Expo, Dart, TypeScript</p></div>
+          <div><span>Architecture</span><p>Clean Architecture, MVVM, Repository, DI, Monorepo</p></div>
+          <div><span>Backend & API</span><p>NestJS, REST, Dio, Socket.IO, Postman, RDK</p></div>
+          <div><span>Data & Tools</span><p>Hive, SQLite, Git, GitHub, Figma, pnpm</p></div>
         </div>
       </div>
     </section>
