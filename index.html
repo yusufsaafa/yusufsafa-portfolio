@@ -109,13 +109,13 @@
       <article class="project project-featured jetlag-project reveal">
         <div class="project-copy">
           <span class="project-index">02 / Full-stack Mobile Platform</span>
-          <h3>Jetlag Platform</h3>
-          <p>DST-aware bir jet lag planlama platformu. Havalimanı IATA kodları, yerel kalkış zamanı, havaalanı zaman dilimleri ve seyahat yönünden yolculuk modelleyerek kişiselleştirilmiş plan üretme altyapısı üzerine geliştiriliyor.</p>
-          <div class="tags"><span>React Native</span><span>Expo</span><span>TypeScript</span><span>NestJS</span><span>pnpm Monorepo</span><span>React Query</span></div>
+          <h3>Jetlag Planner</h3>
+          <p>Uçuş bilgisinden kişiye özel jet lag uyum planı çıkaran mobil uygulama. Havalimanı kodları, gerçek saat dilimleri ve kullanıcının uyku alışkanlıklarından yola çıkan sirkadiyen motor; uçuş öncesi, uçuş sırası ve varış sonrası için gün gün ışık, uyku, kafein, şekerleme ve su önerileri üretiyor.</p>
+          <div class="tags"><span>React Native</span><span>Expo Router</span><span>TypeScript</span><span>NestJS</span><span>Prisma</span><span>PostgreSQL</span><span>Redis</span><span>React Query</span><span>Zustand</span><span>pnpm Monorepo</span></div>
           <ul class="project-points">
-            <li>Mobile, backend ve ortak domain paketlerini aynı TypeScript monorepo içinde ayıran yapı</li>
-            <li>IATA airport data ve gerçek timezone bilgisiyle DST-aware timezone farkı ve eastward/westward yön hesaplama</li>
-            <li>NestJS API, authentication akışı ve recommendation engine için paylaşılan tip/domain katmanları</li>
+            <li>Testlerle kapsanan sirkadiyen motor: hazırlık penceresi, uyum süresi, uçuş evresi ve öncelikli günlük öneriler</li>
+            <li>IATA havalimanı verisi ve gerçek saat dilimleriyle DST-aware fark ve doğu/batı yön hesabı</li>
+            <li>Mobil, NestJS API, Next.js web ve paylaşılan domain paketlerini tek TypeScript monorepo'da toplayan yapı; auth, seyahat ve plan akışları</li>
           </ul>
           <div class="jetlag-badge">Domain-first travel & circadian planning architecture</div>
         </div>
@@ -126,7 +126,7 @@
             <div class="jetlag-node"><strong>02</strong><div><b>NestJS API + Auth</b><span>Typed backend boundary and authenticated flows</span></div></div>
             <div class="jetlag-node"><strong>03</strong><div><b>Trip Domain</b><span>IATA, local departure, timezone and direction model</span></div></div>
             <div class="jetlag-node"><strong>04</strong><div><b>DST-aware Timezone Engine</b><span>Real UTC difference from airport time zones</span></div></div>
-            <div class="jetlag-node"><strong>05</strong><div><b>Recommendation Engine</b><span>Personalized circadian plan pipeline</span></div></div>
+            <div class="jetlag-node"><strong>05</strong><div><b>Circadian Engine</b><span>Light, sleep, caffeine, nap and hydration plan</span></div></div>
           </div>
         </div>
       </article>
